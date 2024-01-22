@@ -5,7 +5,7 @@ A simple and easy to use scene loader system that allows you to quickly start a 
   - Last Released: July 17, 2023
   - Last Version: 1.0.0
   - Namespace: PainfulSmile.Runtime.Systems.SceneLoaderSystem 
-  - Dependencies: [PainfulSmileCore](https://github.com/CanvasDeveloper/painful-internal-assets/-/wikis/assets/core/painfulsmile-core)
+  - Dependencies: [PainfulSmileCore](https://github.com/CanvasDeveloper/painful-internal-assets/wikis/assets/core/painfulsmile-core)
   - AssetStore dependencies: [DOTweenPRO](https://assetstore.unity.com/packages/tools/visual-scripting/dotween-pro-32416)
   - Unity dependencies: TextMeshPro
   - Used for samples: none

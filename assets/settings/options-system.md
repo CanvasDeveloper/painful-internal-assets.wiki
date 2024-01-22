@@ -5,7 +5,7 @@ A simple and easy to use options system that allows you to quickly start a new p
   - Last Released: July 03, 2023
   - Last Version: 1.0.0
   - Namespace: PainfulSmile.Runtime.Systems.OptionsSystem 
-  - Dependencies: [PainfulSmileCore](https://github.com/CanvasDeveloper/painful-internal-assets/-/wikis/assets/core/painfulsmile-core)
+  - Dependencies: [PainfulSmileCore](https://github.com/CanvasDeveloper/painful-internal-assets/wikis/assets/core/painfulsmile-core)
   - AssetStore dependencies: none
   - Unity dependencies: Cinemachine
   - Used for samples: none
