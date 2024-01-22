@@ -5,7 +5,7 @@ Create standardized folders according to the guidelines quickly by a single clic
   - Last Released: June 19, 2023
   - Last Version: 1.0.2
   - Namespace: PainfulSmile.Editor.TemplateCreator
-  - Dependencies: [PainfulSmileEditorCore](https://github.com/CanvasDeveloper/painful-internal-assets/wikis/assets/core/painfulsmile-editor-core)
+  - Dependencies: [PainfulSmileEditorCore](https://github.com/CanvasDeveloper/painful-internal-assets/wiki/painfulsmile-editor-core)
   - Unity dependencies: none
   - AssetStore dependencies: none
   - Used for templates: none
